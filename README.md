@@ -46,6 +46,10 @@ The local post-commit auto-push hook is installed by `scripts/install-auto-push.
 
 Accessibility evidence and remaining human verification are recorded in `ACCESSIBILITY_REPORT.md`.
 
+## Cloudflare Tunnel
+
+The `cloudflared/` package runs the remotely managed tunnel through Docker using a Git-ignored token file. See `cloudflared/README.md` for token rotation, development routes, start/stop commands, readiness checks, and production migration guidance.
+
 ## Marketing consent and qualified leads
 
 - Public opt-in page: `https://vandjwebdesign.com/subscribe`
