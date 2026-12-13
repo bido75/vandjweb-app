@@ -1,0 +1,82 @@
+name: Build and deploy
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  containers:
+    name: Publish production containers
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: website
+            context: vandj-site
+            file: vandj-site/Dockerfile
+          - name: quote-api
+            context: quote-platform/backend
+            file: quote-platform/backend/Dockerfile
+          - name: quote-portal
+            context: quote-platform/frontend
+            file: quote-platform/frontend/Dockerfile
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v7
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.file }}
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository_owner }}/vandj-${{ matrix.name }}:latest
+            ghcr.io/${{ github.repository_owner }}/vandj-${{ matrix.name }}:${{ github.event.workflow_run.head_sha || github.sha }}
+          cache-from: type=gha,scope=${{ matrix.name }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.name }}
+
+  coolify:
+    name: Trigger Coolify production deploys
+    needs: containers
+    runs-on: ubuntu-latest
+    env:
+      COOLIFY_WEBSITE_WEBHOOK: ${{ secrets.COOLIFY_WEBSITE_WEBHOOK }}
+      COOLIFY_QUOTE_API_WEBHOOK: ${{ secrets.COOLIFY_QUOTE_API_WEBHOOK }}
+      COOLIFY_QUOTE_PORTAL_WEBHOOK: ${{ secrets.COOLIFY_QUOTE_PORTAL_WEBHOOK }}
+    steps:
+      - name: Trigger configured webhooks
+        shell: bash
+        run: |
+          set -euo pipefail
+          triggered=0
+          for webhook in "$COOLIFY_WEBSITE_WEBHOOK" "$COOLIFY_QUOTE_API_WEBHOOK" "$COOLIFY_QUOTE_PORTAL_WEBHOOK"; do
+            if [ -n "$webhook" ]; then
+              curl --fail --silent --show-error --retry 3 --request GET "$webhook" >/dev/null
+              triggered=$((triggered + 1))
+            fi
+          done
+          if [ "$triggered" -eq 0 ]; then
+            echo "No Coolify webhook secrets are configured; container publishing completed."
+          else
+            echo "Triggered $triggered Coolify deployment webhook(s)."
+          fi
+

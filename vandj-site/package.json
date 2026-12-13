@@ -1,0 +1,43 @@
+{
+  "name": "vandj-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "node -e \"for (const d of ['.next', '.next-dev']) require('fs').rmSync(d, { recursive: true, force: true })\"",
+    "dev": "next dev",
+    "dev:fresh": "node scripts/dev-fresh.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "sync-rate-card": "node scripts/sync-rate-card.mjs",
+    "assistant:eval": "node scripts/assistant-eval.mjs",
+    "assistant:check": "node scripts/assistant-check.mjs",
+    "assistant:search-test": "tsx tests/assistant/search_quality.mts",
+    "pricing:parity": "node --experimental-strip-types scripts/pricing-parity.ts",
+    "test:e2e": "npm run test:e2e:dev && npm run test:e2e:prod",
+    "test:e2e:dev": "npm run clean && playwright test --config=playwright.dev.config.ts",
+    "test:e2e:prod": "npm run build && playwright test --config=playwright.prod.config.ts",
+    "test:a11y": "playwright test tests/e2e/marketing-accessibility.spec.ts --config=playwright.prod.config.ts",
+    "test:a11y:live": "playwright test tests/e2e/marketing-accessibility.spec.ts --config=playwright.live.config.ts"
+  },
+  "dependencies": {
+    "@calcom/embed-react": "^1.5.3",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.0",
+    "lucide-react": "^0.454.0",
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^20.16.0",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.3"
+  }
+}

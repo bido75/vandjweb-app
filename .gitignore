@@ -1,0 +1,50 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*credential*
+*credentials*
+*.pem
+*.key
+
+# Dependencies and generated application output
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/.turbo/
+**/coverage/
+**/playwright-report/
+**/test-results/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/*.py[cod]
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Local runtime state and logs
+runtime-logs/
+.runtime-*.json
+*.log
+local-ai/data/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Historical extracts and recovery data are intentionally not source code
+.git-history-backup/
+Docus/
+assistant-package-probe/
+latest-platform-probe/
+pre-studio-spec-backup-*/
+probe-v2-*/
+studio-spec-fresh-*/
+studio-spec-staging-*/

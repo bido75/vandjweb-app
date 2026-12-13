@@ -1,0 +1,750 @@
+{
+ "companyName": "V and J Web Design and Hosting",
+ "currency": "USD",
+ "roundTo": 10,
+ "showRange": true,
+ "depositPct": 50,
+ "phases": [
+  {
+   "id": "discovery",
+   "name": "Discovery & Planning",
+   "blurb": "Understanding your goals and mapping the plan before anything is built."
+  },
+  {
+   "id": "design",
+   "name": "UX / UI Design",
+   "blurb": "The look, feel and user experience of every screen."
+  },
+  {
+   "id": "frontend",
+   "name": "Frontend Development",
+   "blurb": "Everything your users see and interact with."
+  },
+  {
+   "id": "backend",
+   "name": "Backend & Infrastructure",
+   "blurb": "The engine, data and hosting behind the scenes."
+  },
+  {
+   "id": "integrations",
+   "name": "Integrations & Features",
+   "blurb": "Connecting to payments, notifications, and other services."
+  },
+  {
+   "id": "qa",
+   "name": "Testing & QA",
+   "blurb": "Making sure everything works reliably before launch."
+  },
+  {
+   "id": "launch",
+   "name": "Deployment & Launch",
+   "blurb": "Getting the finished product live for real users."
+  },
+  {
+   "id": "pm",
+   "name": "Project Management & Support",
+   "blurb": "Keeping the project on track, and supporting you after launch."
+  }
+ ],
+ "items": [
+  {
+   "id": "staticsetup",
+   "phaseId": "discovery",
+   "name": "Site Setup & Content Planning",
+   "explanation": "Initial planning, sitemap and content collection for a simple informational site.",
+   "fixedPrice": 350.0,
+   "perPage": false
+  },
+  {
+   "id": "staticpage",
+   "phaseId": "design",
+   "name": "Static Page Design & Build",
+   "explanation": "Design and build of one informational page (e.g. Home, About, Services, Contact).",
+   "fixedPrice": 250.0,
+   "perPage": true
+  },
+  {
+   "id": "staticcms",
+   "phaseId": "backend",
+   "name": "Basic Content Editor (optional CMS)",
+   "explanation": "Lets you edit page text and images yourself without a developer.",
+   "fixedPrice": 600.0,
+   "perPage": false
+  },
+  {
+   "id": "staticcontactform",
+   "phaseId": "integrations",
+   "name": "Contact Form Setup",
+   "explanation": "A simple form so visitors can message you, delivered to your email.",
+   "fixedPrice": 250.0,
+   "perPage": false
+  },
+  {
+   "id": "staticseo",
+   "phaseId": "launch",
+   "name": "Basic SEO & Speed Setup",
+   "explanation": "Page titles, meta tags and performance basics so the site is found and loads fast.",
+   "fixedPrice": 300.0,
+   "perPage": false
+  },
+  {
+   "id": "brandaudit",
+   "phaseId": "discovery",
+   "name": "Brand & Legacy Product Audit",
+   "explanation": "We review your current site/app, brand assets and content to see what to keep, fix or replace.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "brandstrategy",
+   "phaseId": "discovery",
+   "name": "Brand Strategy & Positioning",
+   "explanation": "We define the refreshed brand voice, positioning and visual direction before design starts.",
+   "fixedPrice": 1200.0,
+   "perPage": false
+  },
+  {
+   "id": "newvisualid",
+   "phaseId": "design",
+   "name": "New Visual Identity (Logo, Color, Type)",
+   "explanation": "Updated logo, color palette and typography applied across the product.",
+   "fixedPrice": 1800.0,
+   "perPage": false
+  },
+  {
+   "id": "redesignexisting",
+   "phaseId": "design",
+   "name": "Redesign of Existing Screens/Pages",
+   "explanation": "Applies the new brand and layout improvements to your current pages or screens.",
+   "fixedPrice": 2600.0,
+   "perPage": false
+  },
+  {
+   "id": "contentmigration",
+   "phaseId": "backend",
+   "name": "Content & Data Migration",
+   "explanation": "Moves your existing content, users and data safely into the rebranded product.",
+   "fixedPrice": 1400.0,
+   "perPage": false
+  },
+  {
+   "id": "redirectsseo",
+   "phaseId": "launch",
+   "name": "URL Redirects & SEO Preservation",
+   "explanation": "Keeps your search rankings and existing links working after the relaunch.",
+   "fixedPrice": 600.0,
+   "perPage": false
+  },
+  {
+   "id": "appstorerelist",
+   "phaseId": "launch",
+   "name": "App Store Listing Refresh",
+   "explanation": "Updates your app's store listing, screenshots and description for the new brand.",
+   "fixedPrice": 500.0,
+   "perPage": false
+  },
+  {
+   "id": "teamrollout",
+   "phaseId": "pm",
+   "name": "Rollout Plan & Team/Customer Communication",
+   "explanation": "Plans how and when the rebrand goes live, and how customers are told about it.",
+   "fixedPrice": 700.0,
+   "perPage": false
+  },
+  {
+   "id": "requirements",
+   "phaseId": "discovery",
+   "name": "Requirements & Discovery Workshop",
+   "explanation": "We meet with your team to map goals, users and success metrics.",
+   "fixedPrice": 600.0,
+   "perPage": false
+  },
+  {
+   "id": "userflows",
+   "phaseId": "discovery",
+   "name": "User Flow & Sitemap Mapping",
+   "explanation": "We chart how people will move through the product, screen by screen.",
+   "fixedPrice": 500.0,
+   "perPage": false
+  },
+  {
+   "id": "techplan",
+   "phaseId": "discovery",
+   "name": "Technical Architecture Plan",
+   "explanation": "We decide the technology and structure the system will be built on.",
+   "fixedPrice": 800.0,
+   "perPage": false
+  },
+  {
+   "id": "competitive",
+   "phaseId": "discovery",
+   "name": "Competitive & Market Review",
+   "explanation": "We look at similar products so yours stands apart.",
+   "fixedPrice": 400.0,
+   "perPage": false
+  },
+  {
+   "id": "wireframes",
+   "phaseId": "design",
+   "name": "Wireframes (Low-fidelity)",
+   "explanation": "Simple screen blueprints to agree on layout before visual design.",
+   "fixedPrice": 700.0,
+   "perPage": false
+  },
+  {
+   "id": "uidesign",
+   "phaseId": "design",
+   "name": "High-Fidelity UI Design",
+   "explanation": "Polished, final-look designs of every screen.",
+   "fixedPrice": 2200.0,
+   "perPage": false
+  },
+  {
+   "id": "designsystem",
+   "phaseId": "design",
+   "name": "Design System / Component Library",
+   "explanation": "A reusable kit of buttons, colors and components for consistency.",
+   "fixedPrice": 1400.0,
+   "perPage": false
+  },
+  {
+   "id": "prototype",
+   "phaseId": "design",
+   "name": "Clickable Prototype",
+   "explanation": "A tappable preview you can click through before we build.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "branding",
+   "phaseId": "design",
+   "name": "Brand Refresh / Visual Identity",
+   "explanation": "Logo, color and type refinements to sharpen your brand.",
+   "fixedPrice": 1800.0,
+   "perPage": false
+  },
+  {
+   "id": "responsive",
+   "phaseId": "frontend",
+   "name": "Responsive Web Frontend Build",
+   "explanation": "Your site or app, built to look great on phones, tablets and desktops.",
+   "fixedPrice": 3200.0,
+   "perPage": false
+  },
+  {
+   "id": "mobileui",
+   "phaseId": "frontend",
+   "name": "Native Mobile App UI (iOS/Android)",
+   "explanation": "The screens and navigation of your mobile app.",
+   "fixedPrice": 4800.0,
+   "perPage": false
+  },
+  {
+   "id": "animations",
+   "phaseId": "frontend",
+   "name": "Micro-interactions & Animation Polish",
+   "explanation": "Small motion details that make the product feel premium.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "accessibility",
+   "phaseId": "frontend",
+   "name": "Accessibility (WCAG) Pass",
+   "explanation": "Ensures the product is usable by people with disabilities.",
+   "fixedPrice": 700.0,
+   "perPage": false
+  },
+  {
+   "id": "authsystem",
+   "phaseId": "backend",
+   "name": "User Authentication & Accounts",
+   "explanation": "Secure sign-up and login so users can safely access their accounts.",
+   "fixedPrice": 1200.0,
+   "perPage": false
+  },
+  {
+   "id": "database",
+   "phaseId": "backend",
+   "name": "Database Design & Setup",
+   "explanation": "Organizes your data so the system runs smoothly at scale.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "adminpanel",
+   "phaseId": "backend",
+   "name": "Admin Dashboard / CMS",
+   "explanation": "A control panel for your team to manage content and users.",
+   "fixedPrice": 2600.0,
+   "perPage": false
+  },
+  {
+   "id": "apidev",
+   "phaseId": "backend",
+   "name": "Custom API Development",
+   "explanation": "Connects your product to other systems and future apps.",
+   "fixedPrice": 2000.0,
+   "perPage": false
+  },
+  {
+   "id": "cloudinfra",
+   "phaseId": "backend",
+   "name": "Cloud Hosting & Infrastructure Setup",
+   "explanation": "Sets up reliable, secure servers for your product to run on.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "roles",
+   "phaseId": "backend",
+   "name": "Roles & Permissions System",
+   "explanation": "Controls who on your team can see or do what.",
+   "fixedPrice": 1000.0,
+   "perPage": false
+  },
+  {
+   "id": "payments",
+   "phaseId": "integrations",
+   "name": "Payment Processing (Stripe/PayPal)",
+   "explanation": "Lets customers pay you securely online.",
+   "fixedPrice": 1400.0,
+   "perPage": false
+  },
+  {
+   "id": "booking",
+   "phaseId": "integrations",
+   "name": "Booking / Scheduling System",
+   "explanation": "Lets customers book appointments or reservations.",
+   "fixedPrice": 2400.0,
+   "perPage": false
+  },
+  {
+   "id": "emailsms",
+   "phaseId": "integrations",
+   "name": "Email & SMS Notifications",
+   "explanation": "Keeps users automatically updated by email or text.",
+   "fixedPrice": 700.0,
+   "perPage": false
+  },
+  {
+   "id": "thirdparty",
+   "phaseId": "integrations",
+   "name": "Third-Party API Integration",
+   "explanation": "Connects your product to an outside service you rely on.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "aifeatures",
+   "phaseId": "integrations",
+   "name": "AI / ML Features",
+   "explanation": "Adds smart, automated capabilities like search or recommendations.",
+   "fixedPrice": 3500.0,
+   "perPage": false
+  },
+  {
+   "id": "analytics",
+   "phaseId": "integrations",
+   "name": "Analytics & Tracking Setup",
+   "explanation": "Shows you how people actually use the product.",
+   "fixedPrice": 500.0,
+   "perPage": false
+  },
+  {
+   "id": "multilang",
+   "phaseId": "integrations",
+   "name": "Multi-language Support",
+   "explanation": "Makes the product usable in more than one language.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "functional",
+   "phaseId": "qa",
+   "name": "Functional & Regression Testing",
+   "explanation": "Confirms every feature works as expected before launch.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  },
+  {
+   "id": "devicetesting",
+   "phaseId": "qa",
+   "name": "Cross-Device / Cross-Browser Testing",
+   "explanation": "Checks the product on the devices and browsers your users have.",
+   "fixedPrice": 600.0,
+   "perPage": false
+  },
+  {
+   "id": "security",
+   "phaseId": "qa",
+   "name": "Security Audit & Penetration Testing",
+   "explanation": "Finds and fixes weaknesses before attackers can.",
+   "fixedPrice": 1600.0,
+   "perPage": false
+  },
+  {
+   "id": "performance",
+   "phaseId": "qa",
+   "name": "Performance & Load Testing",
+   "explanation": "Confirms the product stays fast under real-world traffic.",
+   "fixedPrice": 800.0,
+   "perPage": false
+  },
+  {
+   "id": "hosting",
+   "phaseId": "launch",
+   "name": "Production Hosting Setup",
+   "explanation": "Prepares the live environment your product will run on.",
+   "fixedPrice": 400.0,
+   "perPage": false
+  },
+  {
+   "id": "domain",
+   "phaseId": "launch",
+   "name": "Domain, SSL & DNS Configuration",
+   "explanation": "Connects your web address and secures it with HTTPS.",
+   "fixedPrice": 250.0,
+   "perPage": false
+  },
+  {
+   "id": "storesubmit",
+   "phaseId": "launch",
+   "name": "App Store / Play Store Submission",
+   "explanation": "Handles the paperwork and review process to publish your app.",
+   "fixedPrice": 600.0,
+   "perPage": false
+  },
+  {
+   "id": "launchsupport",
+   "phaseId": "launch",
+   "name": "Launch Day Support",
+   "explanation": "We're on standby to fix anything the moment you go live.",
+   "fixedPrice": 500.0,
+   "perPage": false
+  },
+  {
+   "id": "pmweekly",
+   "phaseId": "pm",
+   "name": "Project Management & Weekly Reporting",
+   "explanation": "Keeps the project organized with regular progress updates.",
+   "fixedPrice": 800.0,
+   "perPage": false
+  },
+  {
+   "id": "training",
+   "phaseId": "pm",
+   "name": "Client Training & Handover Docs",
+   "explanation": "Teaches your team how to use and maintain the system.",
+   "fixedPrice": 500.0,
+   "perPage": false
+  },
+  {
+   "id": "support30",
+   "phaseId": "pm",
+   "name": "30-Day Post-Launch Support",
+   "explanation": "We stay on call to fix issues in the first month live.",
+   "fixedPrice": 900.0,
+   "perPage": false
+  }
+ ],
+ "projectTypes": [
+  {
+   "id": "marketing",
+   "name": "Marketing Website",
+   "description": "A brochure-style site to represent your brand online.",
+   "pagesBased": false,
+   "complexity": "simple",
+   "timeline": "standard",
+   "defaultItems": [
+    "requirements",
+    "userflows",
+    "wireframes",
+    "uidesign",
+    "responsive",
+    "accessibility",
+    "functional",
+    "devicetesting",
+    "hosting",
+    "domain",
+    "launchsupport",
+    "pmweekly"
+   ]
+  },
+  {
+   "id": "ecommerce",
+   "name": "E-commerce Store",
+   "description": "An online store that sells products directly to customers.",
+   "pagesBased": false,
+   "complexity": "standard",
+   "timeline": "standard",
+   "defaultItems": [
+    "requirements",
+    "userflows",
+    "techplan",
+    "wireframes",
+    "uidesign",
+    "designsystem",
+    "responsive",
+    "database",
+    "adminpanel",
+    "apidev",
+    "payments",
+    "emailsms",
+    "analytics",
+    "functional",
+    "devicetesting",
+    "security",
+    "hosting",
+    "domain",
+    "launchsupport",
+    "pmweekly",
+    "support30"
+   ]
+  },
+  {
+   "id": "webapp",
+   "name": "Web Application / SaaS",
+   "description": "A custom, logged-in web product with its own data and dashboard.",
+   "pagesBased": false,
+   "complexity": "advanced",
+   "timeline": "standard",
+   "defaultItems": [
+    "requirements",
+    "userflows",
+    "techplan",
+    "wireframes",
+    "uidesign",
+    "designsystem",
+    "prototype",
+    "responsive",
+    "authsystem",
+    "database",
+    "adminpanel",
+    "apidev",
+    "roles",
+    "cloudinfra",
+    "payments",
+    "analytics",
+    "functional",
+    "security",
+    "performance",
+    "hosting",
+    "domain",
+    "launchsupport",
+    "pmweekly",
+    "support30"
+   ]
+  },
+  {
+   "id": "mobile",
+   "name": "Mobile App (iOS/Android)",
+   "description": "A native mobile app experience for phones and tablets.",
+   "pagesBased": false,
+   "complexity": "advanced",
+   "timeline": "standard",
+   "defaultItems": [
+    "requirements",
+    "userflows",
+    "techplan",
+    "wireframes",
+    "uidesign",
+    "designsystem",
+    "prototype",
+    "mobileui",
+    "animations",
+    "authsystem",
+    "database",
+    "apidev",
+    "cloudinfra",
+    "emailsms",
+    "analytics",
+    "functional",
+    "devicetesting",
+    "security",
+    "storesubmit",
+    "launchsupport",
+    "pmweekly",
+    "support30"
+   ]
+  },
+  {
+   "id": "custom",
+   "name": "Custom Software / Internal Tool",
+   "description": "A bespoke internal system built around a specific workflow.",
+   "pagesBased": false,
+   "complexity": "standard",
+   "timeline": "standard",
+   "defaultItems": [
+    "requirements",
+    "techplan",
+    "wireframes",
+    "responsive",
+    "authsystem",
+    "database",
+    "apidev",
+    "roles",
+    "cloudinfra",
+    "functional",
+    "hosting",
+    "pmweekly",
+    "training"
+   ]
+  },
+  {
+   "id": "api",
+   "name": "API / Backend Only",
+   "description": "A backend service or API with no end-user interface.",
+   "pagesBased": false,
+   "complexity": "standard",
+   "timeline": "standard",
+   "defaultItems": [
+    "requirements",
+    "techplan",
+    "database",
+    "apidev",
+    "cloudinfra",
+    "roles",
+    "functional",
+    "security",
+    "performance",
+    "hosting",
+    "pmweekly"
+   ]
+  },
+  {
+   "id": "staticsite",
+   "name": "Static / Informative Website",
+   "description": "Simple brochure-style pages (Home, About, Services, Contact) \u2014 priced per page.",
+   "pagesBased": true,
+   "complexity": "simple",
+   "timeline": "standard",
+   "defaultItems": [
+    "staticsetup",
+    "staticpage",
+    "staticcontactform",
+    "staticseo",
+    "hosting",
+    "domain",
+    "launchsupport"
+   ]
+  },
+  {
+   "id": "rebrand_static",
+   "name": "Rebrand \u2014 Static Website",
+   "description": "Refreshing brand and design across an existing informational site, priced per page.",
+   "pagesBased": true,
+   "complexity": "standard",
+   "timeline": "standard",
+   "defaultItems": [
+    "brandaudit",
+    "brandstrategy",
+    "newvisualid",
+    "staticpage",
+    "contentmigration",
+    "redirectsseo",
+    "staticseo",
+    "teamrollout",
+    "launchsupport"
+   ]
+  },
+  {
+   "id": "rebrand_webplatform",
+   "name": "Rebrand \u2014 Web Platform / SaaS",
+   "description": "Full brand and UX refresh of an existing web application, including migration.",
+   "pagesBased": false,
+   "complexity": "advanced",
+   "timeline": "standard",
+   "defaultItems": [
+    "brandaudit",
+    "brandstrategy",
+    "newvisualid",
+    "designsystem",
+    "redesignexisting",
+    "responsive",
+    "contentmigration",
+    "database",
+    "adminpanel",
+    "redirectsseo",
+    "functional",
+    "security",
+    "teamrollout",
+    "launchsupport",
+    "pmweekly",
+    "support30"
+   ]
+  },
+  {
+   "id": "rebrand_mobile",
+   "name": "Rebrand \u2014 Mobile App",
+   "description": "Full brand and UX refresh of an existing iOS/Android app, including store relisting.",
+   "pagesBased": false,
+   "complexity": "advanced",
+   "timeline": "standard",
+   "defaultItems": [
+    "brandaudit",
+    "brandstrategy",
+    "newvisualid",
+    "designsystem",
+    "redesignexisting",
+    "mobileui",
+    "animations",
+    "contentmigration",
+    "apidev",
+    "functional",
+    "devicetesting",
+    "appstorerelist",
+    "teamrollout",
+    "launchsupport",
+    "pmweekly",
+    "support30"
+   ]
+  }
+ ],
+ "complexityMultipliers": [
+  {
+   "id": "simple",
+   "name": "Simple",
+   "multiplier": 1,
+   "blurb": "Well-understood, few moving parts"
+  },
+  {
+   "id": "standard",
+   "name": "Standard",
+   "multiplier": 1.3,
+   "blurb": "Typical business complexity"
+  },
+  {
+   "id": "advanced",
+   "name": "Advanced",
+   "multiplier": 1.7,
+   "blurb": "Multiple systems, custom logic"
+  },
+  {
+   "id": "enterprise",
+   "name": "Enterprise",
+   "multiplier": 2.5,
+   "blurb": "High compliance, scale or integration needs"
+  }
+ ],
+ "timelineMultipliers": [
+  {
+   "id": "standard",
+   "name": "Standard",
+   "multiplier": 1,
+   "blurb": "Comfortable, normal-priority schedule"
+  },
+  {
+   "id": "accelerated",
+   "name": "Accelerated",
+   "multiplier": 1.2,
+   "blurb": "Compressed timeline, some overtime"
+  },
+  {
+   "id": "urgent",
+   "name": "Urgent",
+   "multiplier": 1.5,
+   "blurb": "Rush delivery, dedicated priority team"
+  }
+ ]
+}
