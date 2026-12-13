@@ -3,13 +3,14 @@
 ## Target and scope
 
 - Target: WCAG 2.2 Level AA engineering practices for the V and J public website and its customer-facing forms.
-- Scope of this release gate: the marketing subscribe/preferences flows and the CI checks that protect them.
+- Scope of this release gate: the marketing subscribe/preferences flows, the optional mailing-list dialog, and the CI checks that protect them.
 - This report records engineering evidence; it is not a legal compliance claim or certification.
 
 ## Automated evidence
 
 - Playwright and axe checks cover serious/critical violations on the subscribe and preferences pages.
 - The tests exercise keyboard operation, unchecked consent defaults, and 320 CSS-pixel reflow.
+- The mailing-list dialog uses the native dialog modality, supports Escape dismissal, restores normal page access after dismissal, and keeps consent unchecked by default.
 - The website type check and production build are required in CI before deployment.
 - The automated gate runs with `cd vandj-site && npm run test:a11y`.
 

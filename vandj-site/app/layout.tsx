@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { AnnouncementBar, MobileActionBar } from "@/components/Chrome";
 import { Analytics } from "@/components/Analytics";
 import { Assistant } from "@/components/Assistant";
+import { MarketingPopup } from "@/components/MarketingPopup";
 import { JsonLd } from "@/components/Blocks";
 import { businessSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <MobileActionBar />
         <Assistant enabled={process.env.ASSISTANT_ENABLED === "true" || process.env.NEXT_PUBLIC_ASSISTANT_ENABLED === "true"} />
+        <MarketingPopup />
         <Analytics />
         <JsonLd data={businessSchema()} />
       </body>

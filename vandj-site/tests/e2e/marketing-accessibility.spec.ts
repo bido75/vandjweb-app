@@ -33,3 +33,23 @@ test("marketing channel choices are unchecked and keyboard reachable", async ({ 
   await page.keyboard.press("Tab");
   await expect(email).toBeFocused();
 });
+
+test("mailing-list dialog is dismissible and preserves explicit consent", async ({ page }) => {
+  await page.goto("/?marketingPopup=1");
+  const dialog = page.getByRole("dialog", { name: /get practical web and hosting tips/i });
+  await expect(dialog).toBeVisible();
+  const emailConsent = dialog.getByRole("checkbox", { name: /receive promotional and service-related emails/i });
+  await expect(emailConsent).not.toBeChecked();
+  await expect(dialog.getByRole("button", { name: /subscribe by email/i })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  const saved = await page.evaluate(() => localStorage.getItem("vj-marketing-popup-v1"));
+  expect(saved).toContain("dismissed");
+});
+
+test("mailing-list dialog has no serious accessibility violations", async ({ page }) => {
+  await page.goto("/?marketingPopup=1");
+  await expect(page.getByRole("dialog")).toBeVisible();
+  const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+  expect(results.violations.filter((item) => ["critical", "serious"].includes(item.impact || ""))).toEqual([]);
+});
